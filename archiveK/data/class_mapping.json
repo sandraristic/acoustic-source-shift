@@ -1,0 +1,74 @@
+{
+ "CLASS": {
+  "Pistol": [
+   "beretta-92",
+   "colt-1911",
+   "desert-eagle",
+   "glock",
+   "glock-18c",
+   "glock-19-9mm-luger-pistol",
+   "high-standard-22lr",
+   "hk-usp-compact-40-sw-pistol",
+   "kimber-45acp",
+   "lorcin-380acp",
+   "mp-40-40-sw-pistol",
+   "sig-p225"
+  ],
+  "Revolver": [
+   "38sws-dot38-caliber",
+   "nagant-m1895",
+   "rhino-60ds",
+   "ruger-357",
+   "sw-10-8-38spl-revolver",
+   "sw-34-1-22lr-revolver"
+  ],
+  "Shotgun": [
+   "double-barrel-shotgun",
+   "pump-action-shotgun",
+   "remington-870",
+   "saiga-12k"
+  ],
+  "Assault Rifle": [
+   "ak-12",
+   "ak-47",
+   "daewoo-k2",
+   "fn-scar",
+   "hk-g36c",
+   "m16",
+   "m4",
+   "mini-14",
+   "ots-14-groza",
+   "qbz-95",
+   "ruger-ar-556",
+   "sks-rifle",
+   "steyr-aug"
+  ],
+  "Sniper Rifle": [
+   "arctic-warfare-magnum",
+   "kar98k",
+   "m24-sws",
+   "mk14-ebr",
+   "qbu-88",
+   "remington-700",
+   "slr-rifle",
+   "vss-vintorez",
+   "winchester-m14"
+  ]
+ },
+ "EXCLUDE": [
+  "dp-27-lmg",
+  "fn-p90",
+  "hk-ump45",
+  "kriss-vector",
+  "m249-lmg",
+  "mg42-lmg",
+  "mp5-smg",
+  "pp-19-bizon",
+  "remington-22lr",
+  "ruger-22lr",
+  "thompson-m1928",
+  "uzi-smg",
+  "vector-lmg",
+  "winchester-rifle"
+ ]
+}

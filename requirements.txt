@@ -1,0 +1,8 @@
+# versions used for the reported results (Python 3.13)
+numpy==2.5.3
+pandas==3.0.5
+scikit-learn==1.9.1
+scipy
+openpyxl
+matplotlib
+# raw-audio re-extraction only: standard library wave + numpy (no librosa needed)

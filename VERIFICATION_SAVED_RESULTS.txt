@@ -1,0 +1,55 @@
+OK   Archive K clips used                                       recomputed   838.00   manuscript   838.00
+OK   Archive K gun models used                                  recomputed    41.00   manuscript    41.00
+OK   exact duplicate clips removed                              recomputed   165.00   manuscript   165.00
+OK   files shared with Archive E removed                        recomputed    97.00   manuscript    97.00
+OK   class count Pistol                                         recomputed   254.00   manuscript   254.00
+OK   class count Revolver                                       recomputed   103.00   manuscript   103.00
+OK   class count Assault Rifle                                  recomputed   248.00   manuscript   248.00
+OK   class count Sniper Rifle                                   recomputed   179.00   manuscript   179.00
+OK   class count Shotgun                                        recomputed    54.00   manuscript    54.00
+OK   same-model pairs with cross-correlation > 0.95             recomputed    49.00   manuscript    49.00
+OK   pairs > 0.99                                               recomputed     7.00   manuscript     7.00
+OK   clips dropped in the near-duplicate sensitivity run        recomputed    28.00   manuscript    28.00
+OK   same-model pairs screened                                  recomputed  8463.00   manuscript  8463.00
+OK   handcrafted RF, K random, 5 classes                        recomputed    70.04   manuscript    70.00
+OK   handcrafted RF, K random, 4 classes                        recomputed    69.95   manuscript    69.90
+OK   handcrafted RF, K leave-one-model-out, 5 classes           recomputed    33.60   manuscript    33.60
+OK   handcrafted RF, K leave-one-model-out, 4 classes           recomputed    39.61   manuscript    39.60
+OK   handcrafted RF, K leave-one-collection-out, 5 classes      recomputed    18.91   manuscript    18.90
+OK   handcrafted RF, LOCO accuracy on collection D (rounded in text) recomputed    40.35   manuscript    40.00
+OK   handcrafted RF, LOCO accuracy on collection S (rounded in text) recomputed     9.94   manuscript    10.00
+OK   handcrafted RF, LOCO accuracy on collection O (rounded in text) recomputed    14.55   manuscript    15.00
+OK   MelRF, K leave-one-model-out, 5 classes                    recomputed    35.31   manuscript    35.30
+OK   MelSVM, K leave-one-model-out, 5 classes                   recomputed    41.58   manuscript    41.60
+OK   CNN, K leave-one-model-out, 5 classes                      recomputed    34.47   manuscript    34.50
+OK   handcrafted RF, E -> K (four classes)                      recomputed    29.88   manuscript    29.90
+OK   RF, K LOMO 4 classes, without Archive E                    recomputed    40.09   manuscript    40.10
+OK   RF, K LOMO 4 classes, Archive E added to training          recomputed    42.29   manuscript    42.30
+OK   MelSVM, K LOMO 4 classes, without Archive E                recomputed    44.09   manuscript    44.10
+OK   MelSVM, K LOMO 4 classes, Archive E added to training      recomputed    43.53   manuscript    43.50
+OK   Archive E shots                                            recomputed  6202.00   manuscript  6202.00
+OK   Archive E recordings                                       recomputed   549.00   manuscript   549.00
+OK   Archive E shot events                                      recomputed    73.00   manuscript    73.00
+OK   RF, K -> E (shot level, four classes)                      recomputed    29.75   manuscript    29.80
+OK   MelRF, K -> E (shot level, four classes)                   recomputed    24.28   manuscript    24.30
+OK   MelSVM, K -> E (shot level, four classes)                  recomputed    25.11   manuscript    25.10
+OK   CNN, K -> E (shot level, four classes)                     recomputed    28.36   manuscript    28.40
+OK   RF, leave-one-source-out, pooled                           recomputed    29.50   manuscript    29.50
+OK   MelRF, leave-one-source-out, pooled                        recomputed    23.34   manuscript    23.30
+OK   MelSVM, leave-one-source-out, pooled                       recomputed    26.08   manuscript    26.10
+OK   Ep_CNN_dev_purged (recording level)                        recomputed    60.10   manuscript    60.10
+OK   Ep_CNN_mic_purged (recording level)                        recomputed    54.55   manuscript    54.50
+OK   Ep_CNN_ev5 (recording level)                               recomputed    87.93   manuscript    87.90
+OK   Ep_MelRF_dev_purged (recording level)                      recomputed    41.12   manuscript    41.10
+OK   Ep_MelSVM_dev_purged (recording level)                     recomputed    49.49   manuscript    49.50
+OK   handcrafted RF, Archive E, random (results JSON)           recomputed    91.46   manuscript    91.50
+OK   handcrafted RF, Archive E, ev5 (results JSON)              recomputed    70.47   manuscript    70.50
+OK   handcrafted RF, Archive E, dev_purged (results JSON)       recomputed    36.21   manuscript    36.20
+OK   handcrafted RF, Archive E, mic_purged (results JSON)       recomputed    30.97   manuscript    31.00
+OK   handcrafted RF, Archive E, block (results JSON)            recomputed    23.21   manuscript    23.20
+OK   source probe RF|grouped                                    recomputed    76.33   manuscript    76.30
+OK   source probe MelRF|grouped                                 recomputed    99.02   manuscript    99.00
+OK   source probe RF|class_pooled_grouped                       recomputed    48.38   manuscript    48.40
+OK   source probe MelRF|class_pooled_grouped                    recomputed    52.50   manuscript    52.50
+
+All checks passed.
